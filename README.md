@@ -43,7 +43,8 @@ DojDo/
 │   │   ├── connection.py           ← SQLite connection management
 │   │   ├── schema.sql              ← Database table definitions
 │   │   ├── repository.py           ← Database queries and operations
-│   │   └── migrations/             ← Database schema migrations
+│   │   └── migrations/
+│   │       └── __init__.py         ← Database migrations package initialization
 │   │
 │   ├── model/
 │   │   ├── __init__.py             ← Neural network package initialization
@@ -51,7 +52,7 @@ DojDo/
 │   │   ├── activations.py          ← Activation functions
 │   │   ├── losses.py               ← Loss functions
 │   │   ├── optimizers.py           ← Optimization algorithms
-│   │   ├── embeddings.py            ← Token embeddings
+│   │   ├── embeddings.py           ← Token embeddings
 │   │   └── sampling.py             ← Text generation sampling
 │   │
 │   ├── tokenizer/
@@ -63,6 +64,7 @@ DojDo/
 │   │   ├── __init__.py             ← Code generation package initialization
 │   │   ├── generator.py            ← Source code generation
 │   │   └── languages/
+│   │       ├── __init__.py         ← Programming languages package initialization
 │   │       └── cpp.py              ← C++ language support
 │   │
 │   ├── training/
@@ -85,7 +87,7 @@ DojDo/
 │   ├── test_model.py               ← Neural network tests
 │   ├── test_tokenizer.py           ← Tokenizer tests
 │   ├── test_training.py            ← Training tests
-│   ├── test_memory.py              ← Memory system tests
+│   ├── test_memory.py               ← Memory system tests
 │   ├── test_database.py            ← Database tests
 │   └── test_code_generation.py     ← Code generation tests
 │
