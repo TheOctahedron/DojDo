@@ -87,7 +87,7 @@ DojDo/
 │   ├── test_model.py               ← Neural network tests
 │   ├── test_tokenizer.py           ← Tokenizer tests
 │   ├── test_training.py            ← Training tests
-│   ├── test_memory.py               ← Memory system tests
+│   ├── test_memory.py              ← Memory system tests
 │   ├── test_database.py            ← Database tests
 │   └── test_code_generation.py     ← Code generation tests
 │
