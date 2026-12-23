@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dojdo"
+version = "0.1.0"
+description = "A simple AI written in NumPy."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Joseph", email = "joseph.octahedron@gmail.com" }
+]
+dependencies = [
+    "numpy",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-mock",
+    "jupyter",
+]
+
+[tool.setuptools.packages.find]
+include = ["dojdo*"]
+
+[project.scripts]
+dojdo = "dojdo.main:main"
