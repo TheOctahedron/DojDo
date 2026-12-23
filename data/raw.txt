@@ -1,0 +1,816 @@
+# DojDo Initial Corpus
+Version: 0.1.0
+Language: English
+Format: Plain Text
+Purpose: Neural Network Training
+
+==================================================
+GENERAL KNOWLEDGE
+==================================================
+
+### 1. What Is Knowledge?
+
+Knowledge is information that a person or system has acquired through learning, observation, reasoning, or experience.
+
+Knowledge helps us understand the world, recognize patterns, solve problems, and make decisions.
+
+Information and knowledge are related, but they are not identical. Information consists of facts or data. Knowledge involves understanding how those facts relate to one another and how they can be used.
+
+For example:
+
+Water freezes at approximately zero degrees Celsius under standard atmospheric pressure. This is information.
+
+Understanding why water freezes, how temperature affects its state, and how freezing influences the environment represents a broader form of knowledge.
+
+Knowledge can be divided into several categories:
+
+- Declarative knowledge: knowing that something is true.
+- Procedural knowledge: knowing how to perform an action.
+- Conceptual knowledge: understanding relationships between ideas.
+- Experiential knowledge: knowledge acquired through direct experience.
+
+A reliable knowledge system should distinguish established facts from assumptions, opinions, and uncertain conclusions.
+
+### 2. Objects and Their Properties
+
+An object is something that can be identified as a distinct entity.
+
+Objects have properties that describe their characteristics.
+
+For example, a computer can have the following properties:
+
+- Type: electronic device.
+- Processor: central processing unit.
+- Memory: random access memory.
+- Storage: solid-state drive.
+- Operating system: Linux or Windows.
+
+Objects can also have relationships with other objects.
+
+A processor belongs to a computer. A file belongs to a directory. A directory can contain several files.
+
+Understanding objects and their relationships is important in programming, mathematics, databases, and scientific modeling.
+
+### 3. Systems
+
+A system is a collection of interconnected components that work together to perform one or more functions.
+
+A system usually has:
+
+- Components.
+- Relationships between components.
+- Inputs.
+- Processes.
+- Outputs.
+- Rules or constraints.
+
+A computer system receives input, processes information, stores data, and produces output.
+
+A biological system consists of interacting organs, tissues, and cells.
+
+A software system consists of modules, functions, data structures, and other components.
+
+Systems can be simple or extremely complex.
+
+A complex system may contain many smaller subsystems. Each subsystem has its own responsibilities but contributes to the behavior of the larger system.
+
+### 4. Cause and Effect
+
+A cause is an event or condition that contributes to another event.
+
+The resulting event is called an effect.
+
+For example:
+
+A computer receives electrical power. Its components become operational. The operating system starts.
+
+This sequence describes a causal relationship.
+
+However, not every event that occurs before another event causes it.
+
+Correlation means that two variables change together. Causation means that a change in one variable contributes to a change in another.
+
+This distinction is important when analyzing scientific observations and interpreting data.
+
+### 5. Time and Change
+
+Time is a fundamental dimension used to describe the order and duration of events.
+
+Events can be classified as:
+
+- Past: events that have already occurred.
+- Present: events occurring now.
+- Future: events that have not yet occurred.
+
+Change is the difference between the state of an object or system at different moments.
+
+For example, a computer file can change when information is added, removed, or modified.
+
+A physical object can change its position, temperature, or shape.
+
+Some changes are reversible. Others are irreversible.
+
+Understanding time and change is essential in physics, programming, history, and everyday reasoning.
+
+### 6. Energy
+
+Energy is a physical quantity associated with the ability of a system to perform work or transfer heat.
+
+Energy exists in several forms:
+
+- Kinetic energy: energy associated with motion.
+- Potential energy: energy associated with position or configuration.
+- Thermal energy: energy associated with microscopic motion and interactions.
+- Chemical energy: energy associated with chemical structures.
+- Electrical energy: energy associated with electric fields and charges.
+- Nuclear energy: energy associated with atomic nuclei.
+
+Energy can be transferred and transformed.
+
+For example, an electric motor converts electrical energy into mechanical energy and heat.
+
+The law of conservation of energy states that the total energy of an isolated system remains constant.
+
+Energy is not created or destroyed in an ordinary physical process. It changes form or moves between parts of a system.
+
+### 7. Matter
+
+Matter is physical substance that has mass and occupies space.
+
+Matter consists of atoms and molecules.
+
+Atoms contain a nucleus and electrons. The nucleus contains protons and neutrons, except in ordinary hydrogen-1, whose nucleus consists of one proton.
+
+Matter commonly exists in four states:
+
+- Solid.
+- Liquid.
+- Gas.
+- Plasma.
+
+A solid generally maintains its shape and volume.
+
+A liquid maintains its volume but takes the shape of its container.
+
+A gas expands to occupy the available space.
+
+Plasma is an ionized state of matter containing charged particles.
+
+Changes between states can occur when energy is transferred.
+
+For example, ice melts into liquid water when sufficient thermal energy is supplied.
+
+### 8. Scientific Thinking
+
+Scientific thinking is a systematic approach to understanding natural phenomena.
+
+It involves observation, questioning, hypothesis formation, experimentation, analysis, and revision.
+
+A hypothesis is a proposed explanation that can be tested.
+
+An experiment is designed to investigate a question under controlled conditions.
+
+Measurements provide evidence that can support or contradict a hypothesis.
+
+Scientific conclusions should remain open to revision when new evidence becomes available.
+
+A good scientific explanation should be consistent with observations, logically structured, and testable whenever possible.
+
+==================================================
+MATHEMATICS
+==================================================
+
+### 9. What Is Mathematics?
+
+Mathematics is the study of numbers, quantities, structures, patterns, relationships, and logical systems.
+
+It provides methods for describing and analyzing both abstract concepts and real-world phenomena.
+
+Mathematics is used in physics, engineering, economics, computer science, statistics, and many other disciplines.
+
+Its major branches include:
+
+- Arithmetic.
+- Algebra.
+- Geometry.
+- Trigonometry.
+- Calculus.
+- Number theory.
+- Probability.
+- Statistics.
+- Discrete mathematics.
+
+Mathematical reasoning depends on definitions, axioms, logical rules, and proofs.
+
+### 10. Numbers
+
+Numbers represent quantities, positions, measurements, and mathematical relationships.
+
+Several important number systems exist.
+
+Natural numbers are commonly used for counting:
+
+1, 2, 3, 4, 5, ...
+
+Some conventions include zero in the natural numbers, while others begin with one.
+
+Integers include positive numbers, negative numbers, and zero:
+
+..., -3, -2, -1, 0, 1, 2, 3, ...
+
+Rational numbers can be expressed as a ratio of two integers, provided the denominator is not zero.
+
+Examples include:
+
+1/2, 3/4, -5/2, 7.
+
+Irrational numbers cannot be expressed as a ratio of two integers.
+
+Examples include the square root of two and pi.
+
+Real numbers include both rational and irrational numbers.
+
+Complex numbers have the general form:
+
+z = a + bi
+
+where a and b are real numbers and i is the imaginary unit satisfying:
+
+i² = -1
+
+### 11. Arithmetic Operations
+
+Arithmetic is the branch of mathematics concerned with basic numerical operations.
+
+Addition combines quantities.
+
+Example:
+
+7 + 5 = 12
+
+Subtraction determines the difference between quantities.
+
+Example:
+
+12 - 5 = 7
+
+Multiplication represents repeated addition or scaling.
+
+Example:
+
+4 × 3 = 12
+
+Division distributes a quantity into equal parts or determines how many times one quantity fits into another.
+
+Example:
+
+12 / 3 = 4
+
+Division by zero is undefined in ordinary arithmetic.
+
+The order of operations determines how mathematical expressions are evaluated.
+
+A common convention is:
+
+1. Parentheses.
+2. Exponents.
+3. Multiplication and division.
+4. Addition and subtraction.
+
+Operations at the same precedence level are generally evaluated from left to right, according to the applicable mathematical convention.
+
+### 12. Variables
+
+A variable is a symbol representing a value.
+
+Variables are commonly represented by letters such as x, y, and z.
+
+For example:
+
+x + 5 = 12
+
+The variable x represents an unknown value.
+
+Subtracting five from both sides gives:
+
+x = 7
+
+Variables allow mathematical relationships to be expressed without specifying every value in advance.
+
+They are also fundamental in programming.
+
+In Python:
+
+```python
+age = 15
+temperature = 22.5
+name = "DojDo"
+```
+
+Here, age, temperature, and name are variable identifiers associated with values.
+
+### 13. Algebra
+
+Algebra studies mathematical expressions, equations, inequalities, and relationships involving variables.
+
+An expression is a combination of values, variables, and operations.
+
+Example:
+
+3x + 5
+
+An equation states that two expressions are equal.
+
+Example:
+
+3x + 5 = 20
+
+To solve the equation:
+
+3x + 5 = 20
+
+Subtract five from both sides:
+
+3x = 15
+
+Divide both sides by three:
+
+x = 5
+
+The solution is the value that makes the original equation true.
+
+Algebra is used to model relationships and solve problems involving unknown quantities.
+
+### 14. Geometry
+
+Geometry is the study of shapes, sizes, distances, angles, and spatial relationships.
+
+Common geometric objects include:
+
+- Points.
+- Lines.
+- Line segments.
+- Angles.
+- Triangles.
+- Squares.
+- Rectangles.
+- Circles.
+- Polygons.
+- Three-dimensional solids.
+
+A triangle is a polygon with three sides.
+
+The sum of its interior angles in Euclidean geometry is 180 degrees.
+
+The area of a rectangle is calculated as:
+
+A = width × height
+
+The area of a triangle is:
+
+A = (base × height) / 2
+
+The circumference of a circle is:
+
+C = 2πr
+
+where r is the radius.
+
+Geometry is widely used in architecture, computer graphics, engineering, physics, and game development.
+
+### 15. Functions
+
+A mathematical function establishes a relationship between an input and an output.
+
+Each valid input in the domain of a function corresponds to exactly one output.
+
+A function can be written as:
+
+f(x) = 2x + 3
+
+If x = 4:
+
+f(4) = 2 × 4 + 3
+
+f(4) = 11
+
+Functions are important because they describe how one quantity depends on another.
+
+In programming, functions are reusable blocks of code that perform operations and may return results.
+
+### 16. Probability
+
+Probability measures how likely an event is to occur.
+
+Its value ranges from zero to one.
+
+A probability of zero represents an impossible event.
+
+A probability of one represents a certain event.
+
+For equally likely outcomes:
+
+P(A) = Number of favorable outcomes / Total number of outcomes
+
+For example, a fair six-sided die has six possible outcomes.
+
+The probability of rolling a three is:
+
+P(3) = 1/6
+
+Probability is used in statistics, scientific research, machine learning, simulations, and decision analysis.
+
+==================================================
+COMPUTER SCIENCE
+==================================================
+
+### 17. What Is Computer Science?
+
+Computer science is the study of computation, algorithms, information processing, and computational systems.
+
+It investigates how problems can be represented and solved using computers.
+
+Important areas include:
+
+- Algorithms.
+- Data structures.
+- Programming languages.
+- Computer architecture.
+- Operating systems.
+- Databases.
+- Networks.
+- Artificial intelligence.
+- Cybersecurity.
+- Software engineering.
+- Theory of computation.
+
+Computer science is not limited to writing code. It also studies the principles that make computation possible.
+
+### 18. Computers
+
+A computer is an electronic system capable of processing data according to instructions.
+
+A general-purpose computer contains several major components.
+
+The central processing unit executes instructions and performs calculations.
+
+Random access memory stores data and instructions currently needed by running programs.
+
+Persistent storage retains information after the computer is turned off.
+
+Input devices provide information to the system.
+
+Output devices present processed information.
+
+The motherboard connects and coordinates hardware components.
+
+A computer operates through cooperation between hardware and software.
+
+### 19. Binary Representation
+
+Computers represent information using binary digits called bits.
+
+A bit has one of two possible values:
+
+0 or 1.
+
+A group of eight bits is called a byte.
+
+Binary notation uses powers of two.
+
+For example:
+
+1010₂ = 10₁₀
+
+The calculation is:
+
+1 × 8 + 0 × 4 + 1 × 2 + 0 × 1 = 10
+
+Binary representation is used for numbers, text encodings, machine instructions, images, audio, and other forms of digital information.
+
+### 20. Algorithms
+
+An algorithm is a finite sequence of well-defined steps designed to solve a problem or perform a computation.
+
+A good algorithm should have:
+
+- Clearly defined inputs.
+- A sequence of operations.
+- Clearly defined outputs.
+- A termination condition.
+- Correct behavior for its intended inputs.
+
+For example, an algorithm for finding the larger of two numbers can be described as follows:
+
+1. Receive two numbers.
+2. Compare the numbers.
+3. If the first number is greater, return the first number.
+4. Otherwise, return the second number.
+
+Algorithms can be represented using natural language, pseudocode, flowcharts, or programming languages.
+
+### 21. Data Structures
+
+A data structure is a method of organizing and storing data so that it can be accessed and modified efficiently.
+
+Common data structures include:
+
+Arrays store elements in indexed positions.
+
+Linked lists consist of nodes connected through references.
+
+Stacks follow the last-in, first-out principle.
+
+Queues follow the first-in, first-out principle.
+
+Hash tables associate keys with values.
+
+Trees represent hierarchical relationships.
+
+Graphs represent networks of connected vertices and edges.
+
+Different data structures provide different advantages and trade-offs.
+
+Selecting an appropriate data structure depends on the operations a program needs to perform.
+
+### 22. Time and Space Complexity
+
+Algorithm complexity describes how resource requirements change as the input size increases.
+
+Time complexity describes the growth of computational work.
+
+Space complexity describes the growth of memory requirements.
+
+Big O notation is commonly used to express asymptotic complexity.
+
+Examples include:
+
+O(1): constant complexity.
+
+O(log n): logarithmic complexity.
+
+O(n): linear complexity.
+
+O(n log n): linearithmic complexity.
+
+O(n²): quadratic complexity.
+
+An algorithm with O(n) complexity generally scales better than an algorithm with O(n²) complexity for sufficiently large inputs, although actual performance also depends on constants, hardware, and implementation details.
+
+### 23. Operating Systems
+
+An operating system is system software that manages computer hardware and provides services to applications.
+
+Its responsibilities include:
+
+- Process management.
+- Memory management.
+- File system management.
+- Device management.
+- User interaction.
+- Security and permissions.
+- Resource allocation.
+
+Examples of operating systems include Linux, Windows, macOS, Android, and iOS.
+
+An operating system provides abstractions that allow applications to interact with hardware without independently controlling every physical component.
+
+### 24. Databases
+
+A database is an organized collection of data that can be stored, retrieved, and modified.
+
+Database management systems provide methods for managing this information.
+
+Relational databases organize information into tables containing rows and columns.
+
+SQL is a language commonly used to interact with relational databases.
+
+Example:
+
+```sql
+CREATE TABLE users (
+    id INTEGER PRIMARY KEY,
+    username TEXT NOT NULL
+);
+```
+
+A database can store users, messages, settings, documents, and other structured information.
+
+SQLite is a lightweight relational database engine that stores its data in a file.
+
+Databases are useful when information must persist beyond the lifetime of a program.
+
+==================================================
+PROGRAMMING
+==================================================
+
+### 25. What Is Programming?
+
+Programming is the process of creating instructions that a computer can execute.
+
+A program describes operations that transform input data into output data or modify the state of a system.
+
+Programming languages provide syntax and rules for expressing these instructions.
+
+A programmer must understand the problem, design an approach, implement the solution, test its behavior, and maintain the resulting software.
+
+Programming involves both technical knowledge and problem-solving skills.
+
+### 26. Programming Languages
+
+A programming language is a formal language used to express computations.
+
+Different programming languages provide different abstractions, syntax, and execution models.
+
+Python is a high-level language known for readable syntax and a broad ecosystem.
+
+C++ is a compiled language that provides low-level memory control, high performance, and advanced abstractions.
+
+Rust emphasizes memory safety and ownership-based resource management.
+
+JavaScript is widely used in web development and can execute in browsers and server environments.
+
+No programming language is universally best for every task.
+
+The appropriate language depends on project requirements, performance constraints, available libraries, maintainability, and developer expertise.
+
+### 27. Variables and Data Types
+
+A variable is a named reference to a value or storage location, depending on the language and execution model.
+
+A data type defines the kind of value that can be represented and the operations associated with it.
+
+Common data types include:
+
+- Integers.
+- Floating-point numbers.
+- Strings.
+- Booleans.
+- Arrays.
+- Objects.
+- Structures.
+
+In Python:
+
+```python
+count = 10
+price = 19.99
+message = "Hello, DojDo"
+enabled = True
+```
+
+In C++:
+
+```cpp
+int count = 10;
+double price = 19.99;
+std::string message = "Hello, DojDo";
+bool enabled = true;
+```
+
+Different types have different representations, ranges, and behaviors.
+
+### 28. Conditional Statements
+
+Conditional statements allow a program to choose between different execution paths.
+
+A condition is evaluated as true or false.
+
+Python example:
+
+```python
+temperature = 25
+
+if temperature > 30:
+    print("Hot")
+elif temperature > 15:
+    print("Moderate")
+else:
+    print("Cold")
+```
+
+The program evaluates the conditions in order and executes the first matching branch.
+
+Conditional logic is fundamental to decision-making in software.
+
+### 29. Loops
+
+Loops repeat a block of instructions.
+
+A for loop is commonly used when iterating over a sequence or a known range.
+
+A while loop repeats while a condition remains true.
+
+Python example:
+
+```python
+for number in range(5):
+    print(number)
+```
+
+The program prints the numbers zero through four.
+
+Another example:
+
+```python
+count = 0
+
+while count < 3:
+    print(count)
+    count += 1
+```
+
+Loops reduce repeated code and allow programs to process collections of data.
+
+A loop must have an appropriate termination condition when it is not intended to run indefinitely.
+
+### 30. Functions
+
+A function is a reusable unit of code that performs a specific task.
+
+Functions can accept parameters and return values.
+
+Python example:
+
+```python
+def add_numbers(a, b):
+    return a + b
+
+result = add_numbers(5, 7)
+print(result)
+```
+
+The function receives two parameters, adds them, and returns the result.
+
+Functions help divide complex programs into smaller, understandable components.
+
+A well-designed function should generally have a clear responsibility and predictable behavior.
+
+### 31. Errors and Debugging
+
+A software error is a problem that prevents a program from behaving as intended.
+
+Common categories include:
+
+Syntax errors: violations of language grammar.
+
+Runtime errors: problems that occur during execution.
+
+Logic errors: mistakes in the program's reasoning or implementation.
+
+Debugging is the process of identifying, understanding, and correcting defects.
+
+Useful debugging methods include:
+
+- Reading error messages.
+- Inspecting variable values.
+- Using breakpoints.
+- Writing tests.
+- Reproducing the problem.
+- Reducing the problem to a smaller example.
+
+An error message is evidence about a problem, not a reason to guess blindly.
+
+### 32. Software Testing
+
+Software testing evaluates whether a program behaves correctly under specified conditions.
+
+Unit tests examine small components independently.
+
+Integration tests examine interactions between components.
+
+System tests examine the behavior of a complete application.
+
+Regression tests help detect whether new changes have broken previously working functionality.
+
+A useful test should define:
+
+- Initial conditions.
+- Input data.
+- Expected behavior.
+- Actual behavior.
+- Pass or failure result.
+
+Testing does not prove that software is completely free of defects, but it provides evidence about correctness and reliability.
+
+### 33. Version Control
+
+Version control is a system for tracking changes to files over time.
+
+Git is a distributed version control system.
+
+A repository contains project files and their version history.
+
+A commit records a set of changes.
+
+A branch provides an independent line of development.
+
+A merge combines changes from different branches.
+
+A remote repository allows developers to share and synchronize project history.
+
+Git is useful for tracking development, collaborating with others, and recovering earlier versions of a project.
+
+==================================================
+END OF PART 1
+==================================================
