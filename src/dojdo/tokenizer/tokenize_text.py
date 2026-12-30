@@ -3,13 +3,13 @@ dict_dojdo = {} # TEMPORARY PLACEHOLDER
 def tokenizer(message) -> list:
     tokenized = []
 
-    for word in message:
+    for text in message:
 
-        for index_token, token in dict_dojdo.items():
-            if token == word:
-                tokenized.append(index_token)
+        for token, token_id in dict_dojdo.items():
+            if token == text:
+                tokenized.append(token_id)
 
-        if word not in dict_dojdo.values():
+        if text not in dict_dojdo.values():
             tokenized.append("NOT_FOUND:(")
 
     return tokenized
