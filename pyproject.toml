@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dojdo"
+version = "0.0.1"
+description = "Language Model (LM) is written to clear Python. Backend: NumPy/CuPy (optional). Absurd, yet interesting."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Joseph", email = "joseph.octahedron@gmail.com" }
+]
+dependencies = [
+    "numpy",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x"]
+dev = [
+    "pytest",
+    "pytest-mock",
+    "jupyter",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["dojdo*"]
+
+[project.scripts]
+dojdo = "dojdo.main:main"
+
+[tool.setuptools.package-data]
+dojdo = ["data/*.json"]
