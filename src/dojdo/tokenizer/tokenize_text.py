@@ -15,6 +15,6 @@ def tokenizer(message) -> list:
                 tokenized.append(token_id)
 
         if text not in token_dict.keys():
-            tokenized.append("NOT_FOUND:(")
+            tokenized.append(0)
 
     return tokenized
