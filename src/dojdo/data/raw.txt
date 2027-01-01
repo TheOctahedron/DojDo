@@ -1,0 +1,863 @@
+# DAILY LIFE
+Hello, how are you?
+Are you good?
+I am good!
+I love swimming.
+I need to buy bitcoin.
+We love eating apples.
+Visual Studio Code (VS code) is an IDE.
+A laptop is a portable computer.
+What is your name?
+Hello, user.
+I am bad!
+The night is dark.
+I know you love code, but I do too!
+I apologize.
+I love video games very much!
+I go to sleep.
+I will eat lobster.
+My heart is crushed.
+Animals are awesome.
+People are animals too.
+Pineapple is exotic food.
+Coding is beautiful.
+Good luck!
+I love traveling.
+Joseph the Octahedron is the creator of DojDo.
+TheOctahedron's Github link is: https://github.com/TheOctahedron
+TheOctahedron's name is Joseph.
+Smoking is not cool.
+My mood is good.
+You can do this.
+Hello everybody!
+I love candyes!
+
+
+
+
+# MATH
+0123456789
+
+Addition combines two or more numbers into a total.
+
+0 + 1 = 1
+1 + 1 = 2
+2 + 1 = 3
+3 + 1 = 4
+4 + 1 = 5
+5 + 1 = 6
+6 + 1 = 7
+7 + 1 = 8
+8 + 1 = 9
+9 + 1 = 10
+10 + 1 = 11
+10 + 5 = 15
+5 + 5 = 10
+10 + 10 = 20
+20 + 10 = 30
+30 + 10 = 40
+40 + 10 = 50
+50 + 10 = 60
+60 + 10 = 70
+70 + 10 = 80
+80 + 10 = 90
+90 + 10 = 100
+100 + 100 = 200
+250 + 250 = 500
+500 + 500 = 1000
+
+When adding numbers, the order of the operands does not change the result.
+
+3 + 7 = 10
+7 + 3 = 10
+12 + 8 = 20
+8 + 12 = 20
+
+Subtraction finds the difference between numbers. It can also represent removing an amount from a larger quantity.
+
+5 - 1 = 4
+5 - 2 = 3
+5 - 3 = 2
+5 - 4 = 1
+5 - 5 = 0
+10 - 1 = 9
+10 - 5 = 5
+10 - 10 = 0
+20 - 10 = 10
+50 - 20 = 30
+100 - 25 = 75
+100 - 50 = 50
+100 - 100 = 0
+200 - 100 = 100
+1000 - 500 = 500
+
+Subtraction is not commutative. Changing the order of the operands can change the result.
+
+8 - 3 = 5
+3 - 8 = -5
+
+A negative number is less than zero. It represents a value below zero or a direction opposite to the positive direction.
+
+0 - 1 = -1
+0 - 5 = -5
+-1 - 1 = -2
+-2 - 1 = -3
+-5 + 5 = 0
+-10 + 3 = -7
+-4 + 7 = 3
+-3 - 2 = -5
+
+Multiplication represents repeated addition. It is also used to calculate the total of equal groups.
+
+1 * 1 = 1
+1 * 2 = 2
+2 * 2 = 4
+2 * 3 = 6
+3 * 3 = 9
+4 * 3 = 12
+5 * 3 = 15
+5 * 5 = 25
+6 * 4 = 24
+7 * 3 = 21
+8 * 2 = 16
+9 * 3 = 27
+10 * 10 = 100
+10 * 20 = 200
+100 * 100 = 10000
+
+Multiplication can be understood as repeated addition.
+
+3 * 4 = 3 + 3 + 3 + 3 = 12
+5 * 2 = 5 + 5 = 10
+4 * 5 = 4 + 4 + 4 + 4 + 4 = 20
+
+The order of factors does not change the product.
+
+2 * 5 = 10
+5 * 2 = 10
+3 * 4 = 12
+4 * 3 = 12
+
+Multiplying any number by zero produces zero.
+
+0 * 1 = 0
+1 * 0 = 0
+5 * 0 = 0
+12 * 0 = 0
+100 * 0 = 0
+0 * 1000 = 0
+
+Multiplying a number by one leaves it unchanged.
+
+1 * 7 = 7
+7 * 1 = 7
+1 * 25 = 25
+25 * 1 = 25
+1 * 100 = 100
+
+Division separates a quantity into equal groups or determines how many times one number fits into another.
+
+4 / 2 = 2
+6 / 2 = 3
+8 / 2 = 4
+10 / 2 = 5
+10 / 5 = 2
+12 / 3 = 4
+15 / 3 = 5
+20 / 4 = 5
+30 / 5 = 6
+40 / 10 = 4
+100 / 10 = 10
+100 / 5 = 20
+1000 / 100 = 10
+
+Division is the inverse operation of multiplication.
+
+3 * 4 = 12
+12 / 3 = 4
+12 / 4 = 3
+
+Division by zero is undefined. There is no number that can be multiplied by zero to produce a nonzero result.
+
+5 / 0 = undefined
+10 / 0 = undefined
+0 / 0 = undefined
+
+A fraction represents a part of a whole. The numerator is the upper number, and the denominator is the lower number.
+
+1/2 = one half
+1/3 = one third
+1/4 = one quarter
+2/4 = 1/2
+3/6 = 1/2
+4/8 = 1/2
+2/3 = two thirds
+3/4 = three quarters
+
+Equivalent fractions represent the same value.
+
+1/2 = 2/4
+1/2 = 3/6
+1/2 = 4/8
+2/3 = 4/6
+3/5 = 6/10
+
+To add fractions with the same denominator, add their numerators and keep the denominator.
+
+1/5 + 2/5 = 3/5
+2/7 + 3/7 = 5/7
+1/4 + 2/4 = 3/4
+
+To subtract fractions with the same denominator, subtract their numerators.
+
+4/5 - 2/5 = 2/5
+3/4 - 1/4 = 2/4
+5/6 - 2/6 = 3/6
+
+A decimal number uses a decimal point to represent fractional values.
+
+0.1 = one tenth
+0.5 = one half
+0.25 = one quarter
+0.75 = three quarters
+1.5 = one and a half
+2.5 = two and a half
+
+Adding decimal numbers follows the same principle as adding whole numbers. Decimal points should be aligned.
+
+1.2 + 0.3 = 1.5
+2.5 + 1.5 = 4.0
+0.25 + 0.25 = 0.5
+3.75 + 1.25 = 5.0
+
+Multiplying a decimal number by ten moves its decimal point one place to the right.
+
+1.2 * 10 = 12
+0.5 * 10 = 5
+2.35 * 10 = 23.5
+
+Dividing a decimal number by ten moves its decimal point one place to the left.
+
+12 / 10 = 1.2
+5 / 10 = 0.5
+23.5 / 10 = 2.35
+
+Percentages represent parts out of one hundred. The symbol % means per hundred.
+
+1% = 1/100 = 0.01
+10% = 10/100 = 0.1
+25% = 25/100 = 0.25
+50% = 50/100 = 0.5
+75% = 75/100 = 0.75
+100% = 1
+
+To calculate a percentage of a number, multiply the number by the percentage expressed as a decimal.
+
+10% of 100 = 100 * 0.10 = 10
+50% of 80 = 80 * 0.50 = 40
+25% of 200 = 200 * 0.25 = 50
+20% of 50 = 50 * 0.20 = 10
+
+An exponent indicates how many times a number is multiplied by itself.
+
+2^2 = 2 * 2 = 4
+2^3 = 2 * 2 * 2 = 8
+2^4 = 2 * 2 * 2 * 2 = 16
+3^2 = 3 * 3 = 9
+3^3 = 3 * 3 * 3 = 27
+4^2 = 4 * 4 = 16
+5^2 = 5 * 5 = 25
+10^2 = 10 * 10 = 100
+10^3 = 10 * 10 * 10 = 1000
+
+Any nonzero number raised to the power of one remains unchanged.
+
+5^1 = 5
+10^1 = 10
+100^1 = 100
+
+Any nonzero number raised to the power of zero equals one.
+
+2^0 = 1
+5^0 = 1
+10^0 = 1
+100^0 = 1
+
+The square root of a number is a value that, when multiplied by itself, produces the original number.
+
+sqrt(4) = 2
+sqrt(9) = 3
+sqrt(16) = 4
+sqrt(25) = 5
+sqrt(36) = 6
+sqrt(49) = 7
+sqrt(64) = 8
+sqrt(81) = 9
+sqrt(100) = 10
+
+Order of operations determines which calculations should be performed first. Parentheses are evaluated before multiplication and division, which are evaluated before addition and subtraction.
+
+2 + 3 * 4 = 14
+(2 + 3) * 4 = 20
+10 - 2 * 3 = 4
+(10 - 2) * 3 = 24
+20 / 2 + 3 = 13
+20 / (2 + 3) = 4
+
+An equation states that two mathematical expressions have the same value. An unknown variable can represent a number that must be found.
+
+x + 3 = 8
+x = 8 - 3
+x = 5
+
+x - 4 = 6
+x = 6 + 4
+x = 10
+
+2 * x = 12
+x = 12 / 2
+x = 6
+
+x / 3 = 5
+x = 5 * 3
+x = 15
+
+A variable is a symbol that represents a number. The same variable represents the same value throughout a given equation.
+
+x + x = 10
+2x = 10
+x = 5
+
+3x = 18
+x = 18 / 3
+x = 6
+
+2x + 4 = 12
+2x = 12 - 4
+2x = 8
+x = 4
+
+A mathematical expression combines numbers, variables, and operations. Unlike an equation, an expression does not contain an equality statement.
+
+3x + 5
+2a + 7
+4y - 3
+x^2 + 2x + 1
+
+The distributive property allows multiplication to be applied to every term inside parentheses.
+
+2 * (3 + 4) = 2 * 3 + 2 * 4
+2 * 7 = 6 + 8
+14 = 14
+
+3 * (5 + 2) = 3 * 5 + 3 * 2
+21 = 15 + 6
+21 = 21
+
+The associative property states that changing the grouping of addition or multiplication does not change the result.
+
+(2 + 3) + 4 = 2 + (3 + 4)
+5 + 4 = 2 + 7
+9 = 9
+
+(2 * 3) * 4 = 2 * (3 * 4)
+6 * 4 = 2 * 12
+24 = 24
+
+The commutative property states that the order of numbers can be changed in addition and multiplication without changing the result.
+
+4 + 6 = 6 + 4
+4 * 6 = 6 * 4
+
+This property does not apply to subtraction or division.
+
+9 - 4 != 4 - 9
+12 / 3 != 3 / 12
+
+Mathematics uses comparison symbols to describe relationships between numbers.
+
+5 > 3 means five is greater than three.
+2 < 7 means two is less than seven.
+4 = 4 means both values are equal.
+8 >= 8 means eight is greater than or equal to eight.
+3 <= 5 means three is less than or equal to five.
+
+The absolute value of a number represents its distance from zero on the number line. Absolute values are never negative.
+
+|5| = 5
+|-5| = 5
+|0| = 0
+|-12| = 12
+
+A prime number is a natural number greater than one that has exactly two positive divisors: one and itself.
+
+2 is prime.
+3 is prime.
+5 is prime.
+7 is prime.
+11 is prime.
+13 is prime.
+
+A composite number has more than two positive divisors.
+
+4 is composite because its divisors are 1, 2, and 4.
+6 is composite because its divisors are 1, 2, 3, and 6.
+9 is composite because its divisors are 1, 3, and 9.
+12 is composite because its divisors are 1, 2, 3, 4, 6, and 12.
+
+The number one is neither prime nor composite.
+
+The greatest common divisor is the largest positive integer that divides two or more integers without leaving a remainder.
+
+gcd(8, 12) = 4
+gcd(10, 15) = 5
+gcd(18, 24) = 6
+
+The least common multiple is the smallest positive integer that is a multiple of two or more integers.
+
+lcm(2, 3) = 6
+lcm(4, 6) = 12
+lcm(5, 10) = 10
+
+A sequence is an ordered list of numbers that follows a rule.
+
+2, 4, 6, 8, 10
+1, 3, 5, 7, 9
+5, 10, 15, 20, 25
+1, 2, 4, 8, 16, 32
+
+The difference between consecutive terms in an arithmetic sequence is constant.
+
+3, 6, 9, 12, 15
+The common difference is 3.
+
+2, 7, 12, 17, 22
+The common difference is 5.
+
+A geometric sequence is formed by multiplying each term by a constant ratio.
+
+2, 4, 8, 16, 32
+The common ratio is 2.
+
+3, 9, 27, 81
+The common ratio is 3.
+
+Geometry studies shapes, sizes, distances, and spatial relationships.
+
+A square has four equal sides and four right angles.
+A rectangle has four right angles, and opposite sides are equal.
+A triangle has three sides and three interior angles.
+A circle consists of all points in a plane that are at a fixed distance from its center.
+
+The perimeter of a shape is the total length of its boundary.
+
+Square perimeter = 4 * side
+If the side is 5, the perimeter is 4 * 5 = 20.
+
+Rectangle perimeter = 2 * (length + width)
+If the length is 8 and the width is 3, the perimeter is 2 * (8 + 3) = 22.
+
+The area of a square is calculated by multiplying its side by itself.
+
+Area = side * side
+If the side is 4, the area is 4 * 4 = 16.
+
+The area of a rectangle is calculated by multiplying its length by its width.
+
+Area = length * width
+If the length is 6 and the width is 5, the area is 6 * 5 = 30.
+
+The area of a triangle is half the product of its base and height.
+
+Area = (base * height) / 2
+If the base is 8 and the height is 5, the area is (8 * 5) / 2 = 20.
+
+The circumference of a circle is the distance around it.
+
+Circumference = 2 * pi * radius
+
+The area of a circle is calculated using the square of its radius.
+
+Area = pi * radius^2
+
+The mathematical constant pi is approximately equal to 3.14159.
+
+pi * 2 = approximately 6.28318
+pi * 3 = approximately 9.42477
+pi * 4 = approximately 12.56636
+
+A coordinate plane uses two perpendicular number lines to describe positions. The horizontal axis is called the x-axis, and the vertical axis is called the y-axis.
+
+The point (0, 0) is called the origin.
+The point (3, 2) has an x-coordinate of 3 and a y-coordinate of 2.
+The point (-2, 4) has an x-coordinate of -2 and a y-coordinate of 4.
+
+A function describes a relationship between an input and an output. For each permitted input, a function assigns exactly one output.
+
+f(x) = x + 2
+f(1) = 1 + 2 = 3
+f(3) = 3 + 2 = 5
+f(5) = 5 + 2 = 7
+
+A linear function has the general form y = mx + b, where m represents the slope and b represents the y-intercept.
+
+y = 2x + 1
+If x = 1, y = 3.
+If x = 2, y = 5.
+If x = 3, y = 7.
+
+Statistics is the study of collecting, organizing, analyzing, and interpreting data.
+
+The mean is calculated by adding all values and dividing by the number of values.
+
+For the values 2, 4, 6:
+Mean = (2 + 4 + 6) / 3
+Mean = 12 / 3
+Mean = 4
+
+The median is the middle value after the data has been arranged in ascending order.
+
+2, 4, 6, 8, 10
+Median = 6
+
+For an even number of values, the median is the mean of the two middle values.
+
+2, 4, 6, 8
+Median = (4 + 6) / 2
+Median = 5
+
+The mode is the value that appears most frequently.
+
+1, 2, 2, 3, 4
+Mode = 2
+
+Probability describes how likely an event is to occur. Its value ranges from zero to one.
+
+Probability = favorable outcomes / total possible outcomes
+
+A fair coin has two possible outcomes: heads and tails.
+
+Probability of heads = 1/2
+Probability of tails = 1/2
+
+A standard six-sided die has six equally likely outcomes.
+
+Probability of rolling a 1 = 1/6
+Probability of rolling a 6 = 1/6
+Probability of rolling an even number = 3/6 = 1/2
+
+Mathematics is useful because it provides tools for describing quantities, identifying patterns, solving problems, and constructing models of the world. Arithmetic forms the foundation of many mathematical topics, while algebra, geometry, calculus, probability, and statistics extend mathematical reasoning to increasingly complex situations.
+
+
+
+
+# SCIENCE
+A water molecule contains two hydrogen atoms and one oxygen atom.
+A dog is an animal.
+A cat is an animal.
+Sleeping is very important process.
+
+PHYSICS
+Physics is the study of matter, energy, motion, and forces.
+Matter has mass and occupies space.
+Energy can be transferred from one object to another.
+Energy cannot be created or destroyed in an isolated system.
+Kinetic energy is the energy of motion.
+Potential energy is stored energy.
+Gravity is an attractive interaction between objects with mass.
+The Earth has a gravitational field.
+Gravity keeps planets in orbit around stars.
+Mass is a measure of inertia.
+Weight is the force exerted by gravity on an object.
+Force can change the motion of an object.
+Acceleration is the rate of change of velocity.
+Velocity includes both speed and direction.
+Speed measures how fast an object moves.
+Distance measures the length of a path.
+Displacement describes the change in position.
+Newton's first law describes inertia.
+Newton's second law relates force, mass, and acceleration.
+Newton's third law states that interactions involve equal and opposite forces.
+Friction opposes relative motion between surfaces.
+Air resistance acts against objects moving through air.
+Sound is produced by vibrations.
+Sound travels through matter as a mechanical wave.
+Sound cannot travel through a vacuum.
+Light is electromagnetic radiation.
+Light can travel through a vacuum.
+The speed of light in a vacuum is approximately 299792 kilometers per second.
+White light contains many different wavelengths.
+A prism can separate white light into colors.
+Reflection occurs when light bounces off a surface.
+Refraction occurs when light changes direction between materials.
+Electric current is the flow of electric charge.
+Voltage is the electric potential difference between two points.
+Resistance opposes the flow of electric current.
+Conductors allow electric charge to move easily.
+Insulators resist the movement of electric charge.
+Magnets produce magnetic fields.
+Electricity and magnetism are closely related.
+Heat is energy transferred because of a temperature difference.
+Temperature describes the thermal state of a system.
+Solids have a relatively fixed shape.
+Liquids have a fixed volume but take the shape of their container.
+Gases expand to fill their containers.
+Plasma is a state of matter containing charged particles.
+
+CHEMISTRY
+Chemistry is the study of matter and its transformations.
+An atom is a basic unit of a chemical element.
+Atoms contain protons, neutrons, and electrons.
+Protons have a positive electric charge.
+Electrons have a negative electric charge.
+Neutrons have no electric charge.
+The nucleus contains protons and neutrons.
+Electrons occupy regions around the nucleus.
+The atomic number equals the number of protons.
+An element is defined by its atomic number.
+The periodic table organizes chemical elements.
+Hydrogen is the simplest chemical element.
+Oxygen is essential for aerobic respiration.
+Carbon is an important element in organic chemistry.
+Water is a chemical compound.
+A water molecule contains two hydrogen atoms and one oxygen atom.
+The chemical formula of water is H2O.
+Carbon dioxide has the chemical formula CO2.
+Oxygen gas has the chemical formula O2.
+Sodium chloride is commonly known as table salt.
+A molecule consists of two or more chemically bonded atoms.
+Chemical bonds hold atoms together.
+Ionic bonds involve electrostatic attraction between ions.
+Covalent bonds involve shared electron pairs.
+Chemical reactions transform substances into other substances.
+Reactants are the starting substances in a chemical reaction.
+Products are the substances formed by a chemical reaction.
+A catalyst increases the rate of a chemical reaction without being consumed overall.
+Acids can donate protons in chemical reactions.
+Bases can accept protons in chemical reactions.
+The pH scale describes how acidic or basic an aqueous solution is.
+A pH below 7 is acidic.
+A pH of 7 is neutral at standard reference conditions.
+A pH above 7 is basic.
+Oxidation involves the loss of electrons.
+Reduction involves the gain of electrons.
+Combustion is a chemical reaction with an oxidizing agent.
+Many combustion reactions release heat.
+The periodic table contains metals, nonmetals, and metalloids.
+Metals generally conduct electricity.
+Noble gases are generally unreactive.
+Chemical equilibrium occurs when forward and reverse reaction rates are equal.
+Concentration describes the amount of a substance in a given volume or mass.
+
+BIOLOGY
+Biology is the scientific study of living organisms.
+All known living organisms are made of cells.
+The cell is the basic structural unit of life.
+Some organisms consist of a single cell.
+Other organisms consist of many cells.
+The cell membrane separates the cell from its environment.
+The cytoplasm contains many cellular components.
+The nucleus stores most of the genetic information in eukaryotic cells.
+DNA carries hereditary information.
+Genes are segments of DNA.
+Chromosomes contain DNA and associated proteins.
+Proteins perform many functions in living organisms.
+Enzymes are biological catalysts.
+The mitochondrion produces much of the ATP used by eukaryotic cells.
+ATP is a major energy carrier in cells.
+Ribosomes are responsible for protein synthesis.
+Plant cells usually contain chloroplasts.
+Chloroplasts perform photosynthesis.
+Photosynthesis converts light energy into chemical energy.
+Plants use carbon dioxide and water during photosynthesis.
+Photosynthesis releases oxygen.
+Cellular respiration releases energy from organic molecules.
+Many organisms use oxygen for aerobic respiration.
+Bacteria are single-celled organisms.
+Viruses require host cells to reproduce.
+Fungi include yeasts, molds, and mushrooms.
+Animals are multicellular organisms.
+Plants produce their own organic nutrients through photosynthesis.
+An ecosystem includes organisms and their environment.
+Biodiversity describes the variety of life.
+An organism's habitat is the place where it lives.
+A food chain represents feeding relationships.
+Predators consume other organisms.
+Herbivores mainly eat plants or algae.
+Carnivores mainly eat other animals.
+Omnivores consume both plant and animal matter.
+Evolution describes changes in populations over generations.
+Natural selection can influence the frequency of inherited traits.
+Mutations are changes in genetic material.
+Adaptations can improve reproductive success in particular environments.
+The human heart pumps blood through the circulatory system.
+The lungs exchange oxygen and carbon dioxide.
+The brain coordinates many body functions.
+The nervous system transmits electrical and chemical signals.
+Bones support the body and protect internal organs.
+Muscles produce movement through contraction.
+The immune system helps defend the body against pathogens.
+Digestion breaks food into smaller molecules.
+The kidneys help regulate the composition of blood.
+Hormones act as chemical messengers.
+
+ASTRONOMY
+Astronomy is the scientific study of celestial objects and the universe.
+The Sun is a star.
+The Earth orbits the Sun.
+The Moon orbits the Earth.
+The Solar System contains eight recognized planets.
+Mercury is the closest planet to the Sun.
+Venus has a very dense atmosphere.
+Earth has liquid water on much of its surface.
+Mars is often called the Red Planet.
+Jupiter is the largest planet in the Solar System.
+Saturn is famous for its extensive ring system.
+Uranus rotates with an extreme axial tilt.
+Neptune is the most distant recognized planet from the Sun.
+Pluto is classified as a dwarf planet.
+Stars produce energy through nuclear fusion.
+The Sun converts hydrogen into helium through nuclear fusion.
+A galaxy contains stars, gas, dust, and dark matter.
+The Milky Way is the galaxy containing our Solar System.
+Galaxies can have spiral, elliptical, or irregular shapes.
+The universe is expanding.
+Light from distant stars takes time to reach Earth.
+A light-year is a unit of distance.
+A light-year is the distance light travels in one year.
+Black holes have extremely strong gravitational fields.
+The event horizon marks the boundary beyond which light cannot escape.
+Neutron stars are extremely dense stellar remnants.
+Supernovae are powerful stellar explosions.
+A nebula is a cloud of gas and dust in space.
+Planets do not produce visible light through nuclear fusion.
+Asteroids are small rocky bodies orbiting the Sun.
+Comets contain ice, dust, and rocky material.
+Meteorites are fragments of space objects that reach the ground.
+The Moon reflects sunlight.
+Solar eclipses occur when the Moon passes between Earth and the Sun.
+Lunar eclipses occur when Earth passes between the Sun and the Moon.
+The phases of the Moon depend on its position relative to Earth and the Sun.
+Tides are strongly influenced by the gravitational pull of the Moon.
+The Big Bang model describes the early evolution of the universe.
+
+GEOLOGY
+Geology is the study of Earth, its materials, and its history.
+Earth has a crust, mantle, and core.
+The crust is the outermost solid layer of Earth.
+The mantle lies beneath the crust.
+Earth's outer core is liquid.
+Earth's inner core is solid.
+Tectonic plates form the outer rigid layer of Earth.
+Continental drift describes the movement of continents over geological time.
+Earthquakes occur when energy is released within Earth's crust.
+Seismic waves travel through Earth.
+Volcanoes can release lava, ash, and gases.
+Magma is molten rock beneath Earth's surface.
+Lava is molten rock that reaches the surface.
+Igneous rocks form from cooled molten material.
+Sedimentary rocks form from accumulated sediments.
+Metamorphic rocks form when existing rocks are changed by heat and pressure.
+The rock cycle describes transformations between rock types.
+Erosion moves soil and rock from one place to another.
+Weathering breaks down rocks at or near Earth's surface.
+Glaciers can reshape landscapes.
+Soil contains minerals, organic matter, water, and air.
+Fossils provide evidence of ancient life.
+The geological time scale organizes Earth's history.
+Earth is approximately 4.54 billion years old.
+The atmosphere surrounds Earth.
+The hydrosphere includes Earth's water.
+The biosphere includes all known living organisms.
+The atmosphere contains mostly nitrogen and oxygen.
+The ozone layer absorbs much of the Sun's ultraviolet radiation.
+
+SCIENTIFIC METHOD
+Science is a systematic way of studying the natural world.
+Scientific knowledge is based on evidence.
+An observation is information gathered about a phenomenon.
+A hypothesis is a testable proposed explanation.
+An experiment can test a scientific hypothesis.
+Variables are factors that can change in an experiment.
+An independent variable is deliberately changed by a researcher.
+A dependent variable is measured during an experiment.
+Controlled variables are kept consistent when possible.
+A control group provides a comparison for experimental results.
+Data can be qualitative or quantitative.
+Quantitative data are expressed numerically.
+Qualitative data describe qualities or characteristics.
+Measurements always have some degree of uncertainty.
+Repeated experiments can improve confidence in results.
+A scientific theory is a well-supported explanatory framework.
+A scientific law describes a consistent pattern in nature.
+Scientific models represent systems or phenomena.
+Models can be revised when new evidence becomes available.
+Correlation does not necessarily imply causation.
+Peer review allows other researchers to evaluate scientific work.
+Reproducibility is an important part of scientific research.
+Scientific conclusions should be consistent with available evidence.
+An incorrect hypothesis can still contribute to scientific progress.
+New discoveries can change existing scientific explanations.
+Science depends on critical thinking and careful observation.
+
+
+
+
+# PROGRAMMING TERMS
+Python is a programming language or a snake.
+JavaScript (JS) is a programming language.
+DojDo is a language model.
+C++ is a general-purpose programming language that supports low-level programming.
+Science is the systematic study of the natural world through observation, experimentation, measurement, and logical reasoning. It allows humans to investigate how the universe works, from the smallest known particles to enormous galaxies separated by billions of light-years. Scientific knowledge is not created through speculation alone. It develops through careful examination of evidence, the construction of explanations, and repeated attempts to determine whether those explanations are consistent with reality.
+The universe contains an extraordinary variety of physical structures and processes. Matter forms atoms, atoms combine into molecules, and molecules participate in chemical reactions that produce increasingly complex substances. Under suitable conditions, these substances can form organized systems capable of exchanging energy and matter with their surroundings. Stars, planets, oceans, atmospheres, microorganisms, plants, and animals are all parts of the same physical universe, although their structures and behaviors differ enormously.
+Physics investigates the fundamental properties of matter, energy, space, and time. One of its central goals is to describe natural phenomena using mathematical models. Classical mechanics explains how objects move under the influence of forces. It is particularly useful for describing everyday motion, from falling objects to the trajectories of spacecraft. Newton's laws establish relationships between forces, mass, and acceleration. Although classical mechanics is extremely successful at ordinary scales, it is not sufficient to describe every physical situation.
+At very high speeds, comparable to the speed of light, relativistic effects become important. Albert Einstein's theory of special relativity describes how measurements of space and time depend on the relative motion of observers. It also establishes the relationship between mass and energy, commonly expressed through the equation E = mc². General relativity extends these ideas by describing gravity as a geometric property of spacetime. According to this theory, massive objects influence the geometry of spacetime, and other objects move through this curved geometry.
+Quantum mechanics describes physical systems at microscopic scales. At the atomic and subatomic levels, particles do not always behave like small solid objects following definite classical trajectories. Their properties are represented using mathematical states that allow scientists to calculate probabilities of different measurement outcomes. Quantum theory explains atomic structure, chemical bonding, semiconductor behavior, and many other phenomena. It also provides the theoretical foundation for technologies such as lasers, transistors, and magnetic resonance imaging.
+Chemistry studies the composition, structure, properties, and transformations of matter. Atoms consist of nuclei surrounded by electrons. Atomic nuclei contain protons and neutrons, while electrons occupy quantum states around the nucleus. The number of protons determines the chemical element. The arrangement of electrons strongly influences how atoms interact and form chemical bonds. Chemical reactions involve changes in the arrangement of atoms and electrons, but ordinary chemical reactions do not change the identities of atomic nuclei.
+The periodic table organizes chemical elements according to their atomic numbers and recurring chemical properties. Elements in the same group often display similar patterns of chemical behavior because their outer electron configurations are related. Hydrogen, carbon, oxygen, nitrogen, iron, and silicon are examples of elements with important roles in natural systems and modern technology. Carbon is particularly significant in biological chemistry because it can form stable bonds with many other atoms, allowing the creation of large and structurally diverse molecules.
+Chemical reactions are governed by several fundamental principles. The conservation of mass states that, in an ordinary chemical reaction within a closed system, the total mass remains constant. Energy may be absorbed or released during a reaction. Some reactions are exothermic, meaning they transfer energy to their surroundings, while endothermic reactions absorb energy from their surroundings. Reaction rates depend on factors such as temperature, concentration, pressure in gaseous systems, and the presence of catalysts.
+Biology is the scientific study of living organisms and their interactions with the environment. Living systems are organized at multiple levels, including molecules, cells, tissues, organs, organisms, populations, and ecosystems. The cell is generally considered the basic structural and functional unit of life. Some organisms consist of a single cell, while others contain trillions of specialized cells that cooperate to maintain complex biological functions.
+Cells contain molecular structures that perform different tasks. The cell membrane regulates the movement of substances between the cell and its surroundings. The cytoplasm contains many of the components involved in cellular activity. In eukaryotic cells, the nucleus stores most of the organism's genetic information. Mitochondria participate in cellular energy conversion, while ribosomes synthesize proteins according to instructions encoded in messenger RNA.
+Deoxyribonucleic acid, commonly called DNA, stores hereditary information in most living organisms. Its molecular structure consists of two complementary strands arranged in a double helix. The sequence of chemical bases carries information that cells use when producing RNA and proteins. Genes are regions of DNA associated with functional products. However, the relationship between genes and biological characteristics is often complex. Many characteristics depend on multiple genes, environmental conditions, developmental processes, and interactions between different biological systems.
+Evolution is the process through which inherited characteristics of populations change across generations. Natural selection is one important evolutionary mechanism. When individuals differ in inherited traits and some variations influence reproductive success, the frequencies of those traits may change over time. Other mechanisms include genetic drift, mutation, and gene flow. Evolution explains the diversity of living organisms and the existence of shared biological features among different species.
+Ecology examines relationships between organisms and their environments. Ecosystems contain living communities and nonliving components such as water, soil, air, sunlight, and temperature. Energy generally enters most ecosystems through photosynthesis, a process in which plants, algae, and certain bacteria convert light energy into chemical energy. This energy moves through food webs as organisms consume other organisms or organic material. Matter, unlike energy, continuously circulates through biological and geological processes.
+The water cycle describes the movement of water through the atmosphere, land, oceans, and living organisms. Solar energy drives evaporation from bodies of water and surfaces. Water vapor can condense into clouds and eventually return to the surface as precipitation. Some water infiltrates the ground, some flows into rivers and lakes, and some returns to the atmosphere through evaporation and transpiration. The water cycle connects weather, climate, geology, and biology.
+Earth science investigates the structure and processes of our planet. Earth's interior consists of several major layers, including the crust, mantle, outer core, and inner core. The crust and the uppermost mantle form the lithosphere, which is divided into large tectonic plates. These plates move slowly over geological time. Their interactions contribute to earthquakes, volcanic activity, mountain formation, and the creation of ocean basins.
+Geology also studies minerals, rocks, fossils, and the history of Earth's surface. Rocks are commonly classified into three major groups: igneous, sedimentary, and metamorphic. Igneous rocks form when molten material cools and solidifies. Sedimentary rocks develop through the accumulation and transformation of sediments. Metamorphic rocks form when existing rocks are changed by heat, pressure, or chemically active fluids without completely melting.
+Astronomy studies celestial objects and the universe as a whole. Stars are enormous spheres of hot plasma held together by gravity. Their energy is generated primarily through nuclear fusion in their interiors. During the main sequence stage of stellar evolution, many stars convert hydrogen into helium. Their later development depends strongly on their initial mass. Some stars eventually become white dwarfs, while sufficiently massive stars may undergo supernova explosions and leave behind neutron stars or black holes.
+Galaxies are large gravitationally bound systems containing stars, gas, dust, and dark matter. The Milky Way is the galaxy that contains our Solar System. It has a central region, a disk with spiral structure, and an extensive surrounding halo. The Solar System consists of the Sun, eight recognized planets, dwarf planets, moons, asteroids, comets, and smaller objects. Earth is the third planet from the Sun and currently the only known world with confirmed life.
+The study of the universe also involves cosmology, which investigates its origin, large-scale structure, evolution, and possible future. Observations indicate that the universe is expanding. Distant galaxies generally show a relationship between their distance and the rate at which they appear to move away from us. The cosmic microwave background provides evidence of an early hot and dense state of the universe. The modern cosmological model describes the development of the universe using general relativity, particle physics, and astronomical observations.
+Meteorology is the study of the atmosphere and short-term atmospheric processes. Weather is influenced by temperature, pressure, humidity, wind, clouds, and precipitation. Solar radiation heats Earth's surface unevenly, creating temperature differences that contribute to atmospheric circulation. The rotation of Earth also influences large-scale wind patterns through the Coriolis effect. Weather forecasting combines observations, physical equations, and numerical models to estimate future atmospheric conditions.
+Climate science examines long-term patterns in Earth's climate system. Climate depends on interactions among the atmosphere, oceans, land surfaces, ice, and living organisms. Greenhouse gases absorb and emit infrared radiation, influencing the temperature of Earth's atmosphere and surface. Carbon dioxide, methane, and water vapor are important greenhouse gases. Human activities, particularly the burning of fossil fuels and changes in land use, have increased atmospheric concentrations of several greenhouse gases and contributed to global warming.
+Mathematics provides a formal language for describing patterns, quantities, structures, and relationships. Algebra studies mathematical expressions and equations. Geometry investigates shapes, dimensions, and spatial relationships. Calculus describes change and accumulation through derivatives and integrals. Probability theory provides methods for reasoning about uncertain events, while statistics develops techniques for collecting, analyzing, and interpreting data.
+Scientific models use mathematical and conceptual structures to represent aspects of reality. A model is not necessarily a complete description of a system. It may simplify certain properties while preserving the relationships that are important for a particular investigation. Models are useful when direct experimentation is difficult, expensive, or impossible. They can be used to predict outcomes, test hypotheses, and identify relationships that may not be immediately visible.
+Computer science has become an essential part of modern scientific research. Computers can process large datasets, simulate complex systems, analyze experimental measurements, and support the discovery of mathematical patterns. Numerical simulations are used in climate research, astrophysics, fluid dynamics, molecular biology, and engineering. Their reliability depends on the assumptions, equations, numerical methods, and input data used to construct them.
+Artificial intelligence is a broad field concerned with developing computational systems capable of performing tasks that typically require aspects of human intelligence. Machine learning is a subfield of artificial intelligence in which systems learn patterns from data. Instead of explicitly programming every possible response, developers define mathematical models and training procedures that allow parameters to be adjusted based on examples.
+Artificial neural networks consist of interconnected computational units called neurons. Each unit receives numerical inputs, combines them using adjustable weights, applies a mathematical transformation, and produces an output. During training, the model compares its predictions with target values and uses an optimization algorithm to update its parameters. Gradient-based methods are widely used because they provide a way to adjust large collections of parameters in order to reduce a defined loss function.
+Deep learning refers to machine learning methods that use neural networks with multiple layers of computational transformations. These networks can learn increasingly complex representations of data. Convolutional neural networks are commonly used in image processing, while recurrent architectures and transformer models have been applied to sequential and language-related tasks. Transformers use attention mechanisms to represent relationships between elements of an input sequence.
+Large language models are trained on large collections of text and other data. They learn statistical relationships between tokens and generate outputs based on patterns acquired during training. An autoregressive language model predicts a subsequent token using previously processed tokens as context. Its output is therefore produced as a sequence of predictions rather than retrieved from a fixed collection of complete sentences. The quality of a language model depends on many factors, including architecture, training data, optimization, computational resources, and evaluation methods.
+Scientific research is a continuous process of questioning, testing, correcting, and improving explanations. A hypothesis is a proposed explanation that can be examined through observation or experimentation. A scientific theory is a well-supported explanatory framework that accounts for a broad range of evidence. Scientific knowledge remains open to revision when reliable new evidence becomes available. This ability to correct previous conclusions is one of the most important strengths of the scientific method.
+
+
+
+
+# ENCYCLOPEDIA
+Animal Farm is an allegorical novella written by George Orwell.
+The book was published in 1945.
+The story takes place on a farm where animals rebel against their human owner.
+The animals attempt to establish a society based on equality.
+The story explores themes of power, corruption, propaganda, and inequality.
+Napoleon is one of the main characters in the story.
+The book is widely regarded as a political allegory.
+
+Machinarium is a point-and-click adventure game developed by Amanita Design.
+The main character of Machinarium is a small robot named Josef.
+Josef attempts to rescue his girlfriend Berta.
+The game features a hand-drawn visual style.
+Machinarium was released in 2009.
+
+Minecraft is a block-based 3D game with survival and creative modes. 
+The default player character in Minecraft is Steve.
+One of the main goals in Minecraft is to reach the End dimension and defeat the Ender Dragon.
+The game features pixelated graphics.
+Minecraft was released in 2011.
