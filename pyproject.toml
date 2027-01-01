@@ -7,7 +7,7 @@ name = "dojdo"
 version = "0.0.1"
 description = "Language Model (LM) is written to clear Python. Backend: NumPy/CuPy (optional). Absurd, yet interesting."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Joseph", email = "joseph.octahedron@gmail.com" }
 ]
